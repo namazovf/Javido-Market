@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="https://th.bing.com/th/id/R.078d3dbe8c380596aa0a6c56bba5de21?rik=9%2fog5bAkYAetkQ&pid=ImgRaw&r=0">
+    <title>Javido</title>
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <img src="https://th.bing.com/th/id/R.078d3dbe8c380596aa0a6c56bba5de21?rik=9%2fog5bAkYAetkQ&pid=ImgRaw&r=0"
+                    alt="Logo">
+                <div class="after">
+                    ...
+                </div>
+            </div>
+            <div class="wout">
+
+            </div>
+            <div class="links">
+                <div class="start">
+                    <a href="home.html">Home</a>
+                    <a href="favorites.html">Favorites</a>
+                    <a href="about.html">Contact</a>
+                    <div class="sebet" id="cart-icon">
+                        🛒 <span id="cart-count">0</span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="end">
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <form class="search_form" role="search">
+                    <input class="search" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="search_button" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+
+    </nav>
+
+    <div class="page-container">
+        <div class="page-header">
+            <h1>Sevimli Məhsullarım <span id="favorites-count" class="count-badge">0</span></h1>
+            <p>Bəyəndiyiniz məhsulları burada görə bilərsiniz</p>
+        </div>
+
+        <div id="favorites-container">
+            <div class="empty-state" id="empty-favorites">
+                <h2>Hələ heç bir sevimli məhsul yoxdur</h2>
+                <p>Sevimli məhsullarınızı əlavə etmək üçün məhsul kartlarındakı ❤️ ikonuna klikləyin</p>
+                <a href="home.html" style="display: inline-block; margin-top: 20px; padding: 12px 30px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 25px; font-weight: 600;">Məhsullara bax</a>
+            </div>
+            <div class="cards-container" id="favorites-cards" style="display: none;">
+                <div class="cards" id="favorites-list">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3>Haqqımızda</h3>
+                <p>Bu sayt Javid terefinden hazirlanib. Meyve satislarini online sekilde ede bilmeyiniz ucundur.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Əlaqə</h3>
+                <p>Email: namazovcavid49@mail.com</p>
+                <p>Tel: +994 55 894 70 89</p>
+                <p>Baku, Azərbaycan</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sosial</h3>
+                <a href="#">Instagram</a><br>
+                <a href="#">Facebook</a><br>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 MyShop. Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+
+    <div id="basket-modal" class="basket-modal">
+        <div class="basket-modal-content">
+            <div class="basket-modal-header">
+                <h2>Səbət</h2>
+                <span class="close-basket">&times;</span>
+            </div>
+            <div class="basket-items" id="basket-items">
+            </div>
+            <div class="basket-footer">
+                <div class="basket-total">
+                    <strong>Ümumi: <span id="basket-total">0</span> AZN</strong>
+                </div>
+                <button class="checkout-btn">Sifarişi tamamla</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="favorites.js"></script>
+
+</body>
+
+</html>
+

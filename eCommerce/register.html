@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="https://th.bing.com/th/id/R.078d3dbe8c380596aa0a6c56bba5de21?rik=9%2fog5bAkYAetkQ&pid=ImgRaw&r=0">
+    <title>Javido</title>
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <img src="https://th.bing.com/th/id/R.078d3dbe8c380596aa0a6c56bba5de21?rik=9%2fog5bAkYAetkQ&pid=ImgRaw&r=0"
+                    alt="Logo">
+                <div class="after">
+                    ...
+                </div>
+            </div>
+            <div class="wout">
+
+            </div>
+            <div class="links">
+                <div class="start">
+                    <a href="home.html">Home</a>
+                    <a href="favorites.html">Favorites</a>
+                    <a href="about.html">Contact</a>
+                    <div class="sebet" id="cart-icon">
+                        🛒 <span id="cart-count">0</span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="end">
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <form class="search_form" role="search">
+                    <input class="search" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="search_button" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+
+    </nav>
+
+    <div class="form-container">
+        <div class="page-header" style="margin-bottom: 30px;">
+            <h1 style="font-size: 2.5em;">Qeydiyyat</h1>
+            <p>Yeni hesab yaradın</p>
+        </div>
+
+        <form id="registerForm">
+            <div class="form-group">
+                <label for="fullname">Ad Soyad</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Adınızı və soyadınızı daxil edin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="email@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Telefon</label>
+                <input type="tel" id="phone" name="phone" placeholder="+994 XX XXX XX XX" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Şifrə</label>
+                <input type="password" id="password" name="password" placeholder="Şifrə yaradın" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Şifrəni Təsdiqlə</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Şifrəni təkrar daxil edin" required>
+            </div>
+
+            <button type="submit" class="form-button">Qeydiyyatdan Keç</button>
+
+            <div class="form-link">
+                Artıq hesabınız var? <a href="login.html">Daxil olun</a>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3>Haqqımızda</h3>
+                <p>Bu sayt Javid terefinden hazirlanib. Meyve satislarini online sekilde ede bilmeyiniz ucundur.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Əlaqə</h3>
+                <p>Email: namazovcavid49@mail.com</p>
+                <p>Tel: +994 55 894 70 89</p>
+                <p>Baku, Azərbaycan</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sosial</h3>
+                <a href="#">Instagram</a><br>
+                <a href="#">Facebook</a><br>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 MyShop. Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+
+    <div id="basket-modal" class="basket-modal">
+        <div class="basket-modal-content">
+            <div class="basket-modal-header">
+                <h2>Səbət</h2>
+                <span class="close-basket">&times;</span>
+            </div>
+            <div class="basket-items" id="basket-items">
+            </div>
+            <div class="basket-footer">
+                <div class="basket-total">
+                    <strong>Ümumi: <span id="basket-total">0</span> AZN</strong>
+                </div>
+                <button class="checkout-btn">Sifarişi tamamla</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="register.js"></script>
+
+</body>
+
+</html>
+
